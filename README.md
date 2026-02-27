@@ -30,7 +30,7 @@ Screen shake feedback
 INSTALLATION
 
 1)  Clone the repository git clone
-    https://github.com/your-username/physics-arena.git cd physics-arena
+    https://github.com/Yadhu-77/Physics-arena.git 
 
 2)  Install dependencies pip install pygame
 
